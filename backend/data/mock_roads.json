@@ -1,0 +1,103 @@
+{
+  "islamabad": [
+    {
+      "road_name": "Srinagar Highway",
+      "alternate_route": "Kashmir Highway via Faizabad",
+      "alternate_description": "Use Kashmir Highway via Faizabad interchange to bypass Srinagar Highway flooding. Add approximately 8 minutes to journey.",
+      "congestion_reduction_estimate": 0.52,
+      "distance_km": 12.4
+    },
+    {
+      "road_name": "Murree Road (G-10 section)",
+      "alternate_route": "IJP Road via G-9 Markaz",
+      "alternate_description": "Divert via IJP Road through G-9 Markaz to avoid G-10 waterlogging.",
+      "congestion_reduction_estimate": 0.44,
+      "distance_km": 7.1
+    },
+    {
+      "road_name": "Margalla Road",
+      "alternate_route": "Seventh Avenue via Blue Area",
+      "alternate_description": "Use Seventh Avenue through Blue Area as alternate to Margalla Road closure.",
+      "congestion_reduction_estimate": 0.38,
+      "distance_km": 5.8
+    }
+  ],
+  "karachi": [
+    {
+      "road_name": "Korangi Road",
+      "alternate_route": "National Highway via Malir",
+      "alternate_description": "Use National Highway through Malir to bypass Korangi Road flooding. Expect 12-minute delay.",
+      "congestion_reduction_estimate": 0.49,
+      "distance_km": 18.2
+    },
+    {
+      "road_name": "Shahra-e-Faisal",
+      "alternate_route": "University Road via Gulshan-e-Iqbal",
+      "alternate_description": "Divert via University Road through Gulshan-e-Iqbal to avoid Shahra-e-Faisal blockage.",
+      "congestion_reduction_estimate": 0.41,
+      "distance_km": 9.6
+    },
+    {
+      "road_name": "M-9 Motorway approach",
+      "alternate_route": "Hub River Road via SITE",
+      "alternate_description": "Take Hub River Road through SITE industrial area as alternate motorway approach.",
+      "congestion_reduction_estimate": 0.35,
+      "distance_km": 14.3
+    }
+  ],
+  "lahore": [
+    {
+      "road_name": "Ravi Road (Shahdara section)",
+      "alternate_route": "GT Road via Wazirabad Bypass",
+      "alternate_description": "Use GT Road through Wazirabad Bypass to avoid flooded Ravi Road sections.",
+      "congestion_reduction_estimate": 0.46,
+      "distance_km": 22.5
+    },
+    {
+      "road_name": "Canal Road",
+      "alternate_route": "Ferozepur Road via DHA",
+      "alternate_description": "Divert via Ferozepur Road through DHA to bypass Canal Road congestion.",
+      "congestion_reduction_estimate": 0.42,
+      "distance_km": 11.1
+    },
+    {
+      "road_name": "MM Alam Road",
+      "alternate_route": "Gulberg Main Boulevard",
+      "alternate_description": "Use Gulberg Main Boulevard as alternate to MM Alam Road blockage.",
+      "congestion_reduction_estimate": 0.38,
+      "distance_km": 3.2
+    }
+  ],
+  "hyderabad": [
+    {
+      "road_name": "Latifabad Road",
+      "alternate_route": "Makki Shah Road via Qasimabad",
+      "alternate_description": "Use Makki Shah Road through Qasimabad as alternate to flooded Latifabad road.",
+      "congestion_reduction_estimate": 0.44,
+      "distance_km": 6.8
+    },
+    {
+      "road_name": "National Highway (Hyderabad bypass)",
+      "alternate_route": "Indus Highway via old bridge",
+      "alternate_description": "Divert via Indus Highway using old bridge to avoid National Highway congestion near flooding.",
+      "congestion_reduction_estimate": 0.39,
+      "distance_km": 9.4
+    }
+  ],
+  "peshawar": [
+    {
+      "road_name": "Ring Road",
+      "alternate_route": "Charsadda Road via University Town",
+      "alternate_description": "Use Charsadda Road through University Town to bypass Ring Road flooding.",
+      "congestion_reduction_estimate": 0.47,
+      "distance_km": 8.9
+    },
+    {
+      "road_name": "GT Road (Peshawar section)",
+      "alternate_route": "Bara Road via Hayatabad Phase 7",
+      "alternate_description": "Divert via Bara Road through Hayatabad Phase 7 to avoid GT Road accident scene.",
+      "congestion_reduction_estimate": 0.40,
+      "distance_km": 12.3
+    }
+  ]
+}

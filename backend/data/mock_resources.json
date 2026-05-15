@@ -1,0 +1,238 @@
+{
+  "rescue_units": [
+    {
+      "id": "ISB-RU-01",
+      "name": "Rescue 1122 — G-9 Base",
+      "city": "islamabad",
+      "lat": 33.6938,
+      "lon": 73.0651,
+      "status": "available",
+      "capacity": 12,
+      "contact": "051-9222626",
+      "type": "flood_rescue"
+    },
+    {
+      "id": "ISB-RU-02",
+      "name": "NDMA Rapid Response Team — Faizabad",
+      "city": "islamabad",
+      "lat": 33.7215,
+      "lon": 73.0629,
+      "status": "available",
+      "capacity": 20,
+      "contact": "051-9224010",
+      "type": "disaster_response"
+    },
+    {
+      "id": "ISB-RU-03",
+      "name": "CDA Emergency Unit — I-10",
+      "city": "islamabad",
+      "lat": 33.6700,
+      "lon": 73.0300,
+      "status": "available",
+      "capacity": 8,
+      "contact": "051-9252637",
+      "type": "urban_rescue"
+    },
+    {
+      "id": "KHI-RU-01",
+      "name": "Rescue 1122 — Korangi Base",
+      "city": "karachi",
+      "lat": 24.8300,
+      "lon": 67.1100,
+      "status": "available",
+      "capacity": 15,
+      "contact": "021-9922001",
+      "type": "flood_rescue"
+    },
+    {
+      "id": "KHI-RU-02",
+      "name": "Edhi Foundation Emergency — Landhi",
+      "city": "karachi",
+      "lat": 24.8450,
+      "lon": 67.1600,
+      "status": "available",
+      "capacity": 25,
+      "contact": "115",
+      "type": "disaster_response"
+    },
+    {
+      "id": "KHI-RU-03",
+      "name": "Karachi Fire Brigade — Central",
+      "city": "karachi",
+      "lat": 24.8700,
+      "lon": 67.0200,
+      "status": "available",
+      "capacity": 10,
+      "contact": "021-9211915",
+      "type": "fire_rescue"
+    },
+    {
+      "id": "LHR-RU-01",
+      "name": "Rescue 1122 — Shahdara",
+      "city": "lahore",
+      "lat": 31.6100,
+      "lon": 74.3200,
+      "status": "available",
+      "capacity": 12,
+      "contact": "042-9921100",
+      "type": "flood_rescue"
+    },
+    {
+      "id": "LHR-RU-02",
+      "name": "Punjab Disaster Management — Cantt",
+      "city": "lahore",
+      "lat": 31.5400,
+      "lon": 74.3700,
+      "status": "available",
+      "capacity": 18,
+      "contact": "042-9200600",
+      "type": "disaster_response"
+    },
+    {
+      "id": "HYD-RU-01",
+      "name": "Rescue 1122 — Qasimabad",
+      "city": "hyderabad",
+      "lat": 25.3800,
+      "lon": 68.3400,
+      "status": "available",
+      "capacity": 10,
+      "contact": "022-9200100",
+      "type": "flood_rescue"
+    },
+    {
+      "id": "HYD-RU-02",
+      "name": "Sindh Emergency Services — Latifabad",
+      "city": "hyderabad",
+      "lat": 25.4100,
+      "lon": 68.3700,
+      "status": "available",
+      "capacity": 14,
+      "contact": "022-9210101",
+      "type": "disaster_response"
+    },
+    {
+      "id": "PSW-RU-01",
+      "name": "Rescue 1122 — Hayatabad",
+      "city": "peshawar",
+      "lat": 34.0000,
+      "lon": 71.4700,
+      "status": "available",
+      "capacity": 11,
+      "contact": "091-9216501",
+      "type": "flood_rescue"
+    },
+    {
+      "id": "PSW-RU-02",
+      "name": "KPK Disaster Response Unit — Ring Road",
+      "city": "peshawar",
+      "lat": 34.0250,
+      "lon": 71.5100,
+      "status": "available",
+      "capacity": 16,
+      "contact": "091-9214155",
+      "type": "disaster_response"
+    }
+  ],
+  "hospitals": [
+    {
+      "id": "ISB-H-01",
+      "name": "Pakistan Institute of Medical Sciences (PIMS)",
+      "city": "islamabad",
+      "lat": 33.7200,
+      "lon": 73.0600,
+      "beds_available": 45,
+      "emergency": true,
+      "contact": "051-9261170"
+    },
+    {
+      "id": "ISB-H-02",
+      "name": "Shifa International Hospital",
+      "city": "islamabad",
+      "lat": 33.7080,
+      "lon": 73.0480,
+      "beds_available": 30,
+      "emergency": true,
+      "contact": "051-8464646"
+    },
+    {
+      "id": "ISB-H-03",
+      "name": "Federal Government Polyclinic",
+      "city": "islamabad",
+      "lat": 33.7150,
+      "lon": 73.0700,
+      "beds_available": 20,
+      "emergency": true,
+      "contact": "051-9205756"
+    },
+    {
+      "id": "KHI-H-01",
+      "name": "Aga Khan University Hospital",
+      "city": "karachi",
+      "lat": 24.8965,
+      "lon": 67.0778,
+      "beds_available": 60,
+      "emergency": true,
+      "contact": "021-34864825"
+    },
+    {
+      "id": "KHI-H-02",
+      "name": "Civil Hospital Karachi",
+      "city": "karachi",
+      "lat": 24.8688,
+      "lon": 67.0174,
+      "beds_available": 120,
+      "emergency": true,
+      "contact": "021-99215740"
+    },
+    {
+      "id": "LHR-H-01",
+      "name": "Mayo Hospital Lahore",
+      "city": "lahore",
+      "lat": 31.5600,
+      "lon": 74.3200,
+      "beds_available": 80,
+      "emergency": true,
+      "contact": "042-99200500"
+    },
+    {
+      "id": "LHR-H-02",
+      "name": "Services Hospital Lahore",
+      "city": "lahore",
+      "lat": 31.5200,
+      "lon": 74.3100,
+      "beds_available": 50,
+      "emergency": true,
+      "contact": "042-99203740"
+    },
+    {
+      "id": "HYD-H-01",
+      "name": "Liaquat University Hospital",
+      "city": "hyderabad",
+      "lat": 25.3900,
+      "lon": 68.3600,
+      "beds_available": 35,
+      "emergency": true,
+      "contact": "022-9200764"
+    },
+    {
+      "id": "PSW-H-01",
+      "name": "Hayatabad Medical Complex",
+      "city": "peshawar",
+      "lat": 34.0050,
+      "lon": 71.4800,
+      "beds_available": 40,
+      "emergency": true,
+      "contact": "091-9217401"
+    },
+    {
+      "id": "PSW-H-02",
+      "name": "Lady Reading Hospital",
+      "city": "peshawar",
+      "lat": 34.0100,
+      "lon": 71.5700,
+      "beds_available": 55,
+      "emergency": true,
+      "contact": "091-9212471"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "islamabad": {
+    "lat": 33.6844, "lon": 73.0479,
+    "flood_prone_areas": ["G-10", "G-11", "I-8", "Nullah Lai corridor", "G-13", "H-8"],
+    "risk_level": "HIGH",
+    "population_density": "medium",
+    "resources": {
+      "rescue_units": [
+        {"name": "Rescue 1122 G-8", "lat": 33.691, "lon": 73.053, "status": "available", "capacity": 15},
+        {"name": "NDMA Response Unit F-7", "lat": 33.726, "lon": 73.070, "status": "available", "capacity": 20}
+      ],
+      "hospitals": [
+        {"name": "PIMS", "lat": 33.720, "lon": 73.071},
+        {"name": "Polyclinic", "lat": 33.718, "lon": 73.070},
+        {"name": "Shifa International", "lat": 33.728, "lon": 73.048}
+      ],
+      "fire_stations": [
+        {"name": "CDA Fire Station G-9", "lat": 33.706, "lon": 73.062}
+      ]
+    },
+    "alternate_routes": {
+      "G-10 to G-11": "Margalla Road",
+      "Srinagar Highway bypass": "Murree Road via Faizabad"
+    }
+  },
+  "karachi": {
+    "lat": 24.8607, "lon": 67.0011,
+    "flood_prone_areas": ["Orangi Town", "Liaquatabad", "Korangi", "Malir", "Baldia Town", "Kemari"],
+    "risk_level": "CRITICAL",
+    "population_density": "very_high",
+    "resources": {
+      "rescue_units": [
+        {"name": "Edhi Rescue Central", "lat": 24.869, "lon": 67.010, "status": "available", "capacity": 30},
+        {"name": "KPMC Unit 1", "lat": 24.855, "lon": 67.020, "status": "available", "capacity": 20},
+        {"name": "Rangers Quick Response", "lat": 24.880, "lon": 66.990, "status": "available", "capacity": 25}
+      ],
+      "hospitals": [
+        {"name": "Aga Khan Hospital", "lat": 24.861, "lon": 67.062},
+        {"name": "JPMC", "lat": 24.857, "lon": 67.010},
+        {"name": "Civil Hospital Karachi", "lat": 24.851, "lon": 67.013}
+      ],
+      "fire_stations": [
+        {"name": "KMC Fire Brigade Central", "lat": 24.863, "lon": 67.021}
+      ]
+    },
+    "alternate_routes": {
+      "Shahrah-e-Faisal bypass": "University Road via Nursery",
+      "Korangi bypass": "Landhi Road via Malir"
+    }
+  },
+  "lahore": {
+    "lat": 31.5204, "lon": 74.3587,
+    "flood_prone_areas": ["Data Darbar area", "Shahdara", "Ravi Road", "Baghbanpura"],
+    "risk_level": "MEDIUM",
+    "population_density": "high",
+    "resources": {
+      "rescue_units": [
+        {"name": "Rescue 1122 HQ", "lat": 31.541, "lon": 74.358, "status": "available", "capacity": 40},
+        {"name": "Punjab Emergency Service", "lat": 31.510, "lon": 74.340, "status": "available", "capacity": 25}
+      ],
+      "hospitals": [
+        {"name": "Services Hospital", "lat": 31.530, "lon": 74.329},
+        {"name": "Mayo Hospital", "lat": 31.570, "lon": 74.314},
+        {"name": "Jinnah Hospital", "lat": 31.480, "lon": 74.308}
+      ],
+      "fire_stations": [
+        {"name": "Lahore Fire Station Gulberg", "lat": 31.520, "lon": 74.355}
+      ]
+    },
+    "alternate_routes": {
+      "Mall Road bypass": "Jail Road via Ferozepur Road",
+      "Ravi Road alternate": "GT Road via Shahdara"
+    }
+  },
+  "hyderabad": {
+    "lat": 25.3960, "lon": 68.3578,
+    "flood_prone_areas": ["Latifabad", "Qasimabad", "City area", "Heerabad"],
+    "risk_level": "HIGH",
+    "population_density": "high",
+    "resources": {
+      "rescue_units": [
+        {"name": "Rescue 1122 Hyderabad", "lat": 25.390, "lon": 68.360, "status": "available", "capacity": 20},
+        {"name": "Civil Defence Unit Hyderabad", "lat": 25.405, "lon": 68.370, "status": "available", "capacity": 15}
+      ],
+      "hospitals": [
+        {"name": "Liaquat University Hospital", "lat": 25.395, "lon": 68.355},
+        {"name": "Civil Hospital Hyderabad", "lat": 25.383, "lon": 68.362}
+      ],
+      "fire_stations": [
+        {"name": "HDA Fire Station", "lat": 25.399, "lon": 68.358}
+      ]
+    },
+    "alternate_routes": {
+      "Latifabad bypass": "Autobahn Road",
+      "City center bypass": "Qasimabad Road"
+    }
+  }
+}
